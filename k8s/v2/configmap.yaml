@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: demo-app-config
+  labels:
+    app: demo-app
+    version: v2
+data:
+  NODE_ENV: "production"
+  PORT: "3000"
+  APP_VERSION: "2.0.0"
+  # Additional config that could be useful
+  LOG_LEVEL: "info"
+  API_PREFIX: "/v1"

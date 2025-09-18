@@ -1,0 +1,13 @@
+apiVersion: v2
+name: microservice
+description: A Helm chart for microservice deployment on Kubernetes
+type: application
+version: 0.1.0
+appVersion: "demo"
+keywords:
+  - microservice
+  - nodejs
+  - api
+maintainers:
+  - name: X-Team DevOps
+    email: devops@x-team.com
